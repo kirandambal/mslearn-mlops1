@@ -1,7 +1,10 @@
 name: Manually trigger Azure ML training
 
 on:
-  workflow_dispatch:
+    workflow_dispatch:
+    pull_request:
+        branches:
+            - main
 
 jobs:
   train:
